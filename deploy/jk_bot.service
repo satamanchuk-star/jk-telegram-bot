@@ -1,0 +1,13 @@
+[Unit]
+Description=JK Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/jk-telegram-bot
+ExecStart=/opt/jk-telegram-bot/.venv/bin/python bot.py
+Restart=always
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
